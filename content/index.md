@@ -9,7 +9,6 @@ currently in the works
 
 # now
 
-> figuring out how to host a website for free
-
-
-[[an opinionated way to consume media]]
+- figuring out how to write stuff online
+- which printer to buy for photos...
+- can you actually have a positive relation with social media?

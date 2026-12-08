@@ -3,7 +3,7 @@ up: "[[your inputs decide your outputs]]"
 post_number: 1
 tags:
   - blog
-draft: false
+draft: true
 title: an opinionated way to consume media
 description: guidelines, rants and intention
 date: 2026-09-19
