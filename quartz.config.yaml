@@ -142,6 +142,7 @@ plugins:
     layout:
       position: left
       priority: 50
+      display: desktop-only
   - source: "@quartz-community/graph"
     enabled: false
     layout:
@@ -238,6 +239,7 @@ plugins:
     layout:
       position: left
       priority: 25
+      display: desktop-only
   - source: "@quartz-community/spacer"
     enabled: true
     options: {}
