@@ -1,12 +1,13 @@
 ---
 up: "[[your inputs decide your outputs]]"
-post_number: 1
 tags:
   - blog
-draft: true
+draft: false
+post_number: 1
 title: an opinionated way to consume media
 description: guidelines, rants and intention
 date: 2026-09-19
+lastUpdated: 2026-12-09
 ---
 
 How I consume media on the internet. 
@@ -95,7 +96,7 @@ Movies can't simply just fill in the gaps of my day like reels or an instragram 
 
 Algorithms do excel at bringing me new creators and content than online communities than anything else, I also don't want to lose that feature. I don't think anyone wants to. 
 
-Therefore you tune your platform base in such a way that hides the bad parts. More on that next time...
+Therefore you tune your platform base in such a way that hides the bad parts. 
 
 ## tl;dr
 
@@ -108,7 +109,6 @@ in short, what I am trying to get here is:
 
 The way I do this is with tools and browser extensions and more guidelines but really it's always a **work in progress** - but that keeps me aware. We can all gain some benefit with some more awareness. 
 
-Thanks for reading. 
 
 ---
 
@@ -118,5 +118,5 @@ Thanks for reading.
 2. Whatever I shared here are for consumers, not creators. Creators have the hardest job there is and the algorithms make it harder. I don't want to portray that I am against them. I simply find the idea of managing your information and digital diet highly important - but I will still consume media from the creators I care about. (whether or not they conform to the rules of the algorithm)
 3. I didn't talk about the other harmful-aspects that Reels, Shorts and other short-form media have in general like: diminished attention span, way too much stimulation, their natural addictive nature, delusion spreading, being extreme and exaggerated etc. - because well I think most people of my generation are aware of it, but are in denial of it. Quitting these platforms seems the obvious answer to this problem (as is ironically - also viral), but it's not a one day solution and in my experience fails often. Changing your digital landscape and focusing on the how and what you consume FIRST, was what what worked for me - which naturally removed the bad stuff. It has done so in a way that it feels even comical to think about being mindless about media. 
 4. I also didn't talk about News - which I think is whole another topic - but simply I don't read and consume news very often, so don't have a lot of thoughts on it.
-5. There is a lack of examples in this post because I would need to find bad examples on the platforms I don't like and I am not doing that.
+5. There is a lack of examples in this post because I would need to find bad examples on the platforms I don't like and I don't want to do that.
 6. Please share your thoughts! (when I do get the commenting system working)

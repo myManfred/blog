@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: manny's many musings
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -16,9 +16,9 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: Cascadia Mono
+      body: Cascadia Mono
+      code: Cascadia Mono
     colors:
       lightMode:
         light: "#faf8f8"
@@ -49,7 +49,7 @@ plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
-      defaultDateType: modified
+      defaultDateType: created
       priority:
         - frontmatter
         - git
@@ -134,16 +134,16 @@ plugins:
   - source: "@quartz-community/content-page"
     enabled: true
   - source: "@quartz-community/folder-page"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/tag-page"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/explorer"
     enabled: true
     layout:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -234,7 +234,7 @@ plugins:
       title: Recent Notes
       limit: 5
       linkToMore: false
-      showTags: true
+      showTags: false
     layout:
       position: left
       priority: 25
@@ -255,8 +255,10 @@ plugins:
     options:
       includeAll: false
       includedProperties:
+        - post_number
         - description
-        - tags
+        - lastUpdated
+        #- tags
         - aliases
       excludedProperties: []
       hidePropertiesView: false
