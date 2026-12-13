@@ -78,8 +78,9 @@ plugins:
     layout:
       position: right
       priority: 30
+      display: desktop-only
   - source: "@quartz-community/description"
-    enabled: true
+    enabled: false
     order: 70
   - source: "@quartz-community/latex"
     enabled: true
@@ -167,6 +168,7 @@ plugins:
     layout:
       position: beforeBody
       priority: 10
+      #display: desktop-only
   - source: "@quartz-community/content-meta"
     enabled: true
     layout:
@@ -189,13 +191,13 @@ plugins:
       priority: 30
       group: toolbar
   - source: "@quartz-community/reader-mode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 35
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 5
@@ -221,9 +223,9 @@ plugins:
         }
     layout:
       position: afterBody
-      priority: 10
+      priority: 50
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
       links:
         GitHub: https://github.com/jackyzha0/quartz
@@ -243,7 +245,7 @@ plugins:
       priority: 25
       display: desktop-only
   - source: "@quartz-community/spacer"
-    enabled: true
+    enabled: false
     options: {}
     order: 25
     layout:

@@ -25,7 +25,7 @@ None of the things I write (and will be writing) here are permanent, they are ev
 
 ---
 
-- First Post!: [[Disregard clickbait]]
+- First Post!: [[disregard clickbait]]
 
 # now
 
@@ -33,4 +33,6 @@ None of the things I write (and will be writing) here are permanent, they are ev
 - watching - [The Bear](https://www.themoviedb.org/tv/136315-the-bear)
 - reading - [[Anxiety; A philosophical guide]] by Samir Chopra
 
-Say Hi in the comment box below (powered by [Giscus](https://giscus.app/))
+---
+
+Say Hi in the comment box below (powered by [Giscus](https://giscus.app/)). I don't have any way to actually see if people are here, so yeah please DO say hi. 
