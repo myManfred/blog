@@ -2,30 +2,35 @@
 tags:
   - blog
 draft: false
+comments: "true"
 title: manny's many musings
 date: 2026-12-09
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-13
 ---
 hello, I go online by *manny* - welcome to my corner on the internet.
 I think/read/write a bunch sometimes, and sometimes some of that is useful/interesting/weird. That goes here. 
 
-I am really particular about a lot of things but especially how I interact with the internet, part of which made me create this place. (and a lot of ~~demands~~ requests from friends.) I am also not really sure what this place will be, but it's going to be interesting (and possibly fun too.)
+Making a blog in 2026, why? Modern social media doesn't interest me, wanted to actually have a place to share thoughts, not scroll them. 
+And I want to write more, question more, learn more, be curious more, and have fun (more).
 
-I am thinking of it as keeping a log of sorts, will see...
+A blog can fascilitate that.
 
 None of the things I write (and will be writing) here are permanent, they are everchanging. Don't know what I mean? google [digital gardening](https://jzhao.xyz/posts/digital-gardening).
 
+```md
+                |\__/,|   (`\
+              _.|o o  |_   ) )
+  --------------(((---(((-------------
+```
+
 ---
 
-- First Post!: [[an opinionated way to consume media]]
+- First Post!: [[Disregard clickbait]]
 
 # now
 
 - listening - [Light, Dark, Light Again by Angie McMahon](https://open.spotify.com/album/7kGXsZHSwblgzytzITVbLg?si=WeLrPVFJQqueehgij8-hUw)
-- watching - nothing at the moment (any recommendations?)
+- watching - [The Bear](https://www.themoviedb.org/tv/136315-the-bear)
 - reading - [[Anxiety; A philosophical guide]] by Samir Chopra
 
-# things that have surprised me recently
-
-- you need to make sure to set different layouts and more for rendering websites on mobile and desktop.
-- 
+Say Hi in the comment box below (powered by [Giscus](https://giscus.app/))

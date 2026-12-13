@@ -20,26 +20,26 @@ configuration:
       body: Cascadia Mono
       code: Cascadia Mono
     colors:
-      lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
-      darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+      lightMode: # AyuLight
+        light: "#fcfcfc"
+        lightgray: "#e7e8e9"
+        gray: "#abb0b6"
+        darkgray: "#5c6166"
+        dark: "#3b3f43"
+        secondary: "#399ee6"
+        tertiary: "#ff9940"
+        highlight: rgba(57, 158, 230, 0.12)
+        textHighlight: rgba(255, 153, 64, 0.25)
+      darkMode: #AyuDark
+        light: "#0b0e14"
+        lightgray: "#1b1f29"
+        gray: "#565b66"
+        darkgray: "#bfbdb6"
+        dark: "#e6e1cf"
+        secondary: "#59c2ff"
+        tertiary: "#ffb454" # orange ffaa33, ffcc66
+        highlight: rgba(89, 194, 255, 0.12)
+        textHighlight: rgba(255, 180, 84, 0.25)
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -59,9 +59,9 @@ plugins:
     enabled: true
     options:
       theme:
-        light: github-light
-        dark: github-dark
-      keepBackground: false
+        light: ayu-light
+        dark: ayu-dark
+      keepBackground: true
     order: 20
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
@@ -98,8 +98,9 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: false
     options:
-      theme: tokyo-night
+      theme: Minimal
       mode: both
+      themeFonts: false
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
@@ -205,11 +206,12 @@ plugins:
       provider: giscus
       options:
         {
-          repo: TODO:username/repo-name,
-          repoId: TODO:your-repo-id,
+          repo: myManfred/blog,
+          repoId: R_kgDOWMEcoA,
           category: Announcements,
-          categoryId: TODO:your-category-id,
-          mapping: url,
+          categoryId: DIC_kwDOWMEcoM4DNSDH,
+          #mapping: url,
+          mapping: pathname,
           strict: true,
           reactionsEnabled: true,
           inputPosition: bottom,
