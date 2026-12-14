@@ -73,7 +73,7 @@ plugins:
     enabled: true
     order: 30
   - source: "@quartz-community/table-of-contents"
-    enabled: true
+    enabled: false
     order: 50
     layout:
       position: right
@@ -121,7 +121,7 @@ plugins:
   - source: "@quartz-community/short-permalinks"
     enabled: true
     options:
-      optIn: false
+      optIn: true
     layout:
       position: beforeBody
       priority: 25
@@ -143,7 +143,7 @@ plugins:
     enabled: true
     layout:
       position: left
-      priority: 50
+      priority: 35
       display: desktop-only
   - source: "@quartz-community/graph"
     enabled: false
@@ -242,7 +242,7 @@ plugins:
       showTags: false
     layout:
       position: left
-      priority: 25
+      priority: 40
       display: desktop-only
   - source: "@quartz-community/spacer"
     enabled: false
