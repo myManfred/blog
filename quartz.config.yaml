@@ -261,13 +261,14 @@ plugins:
     options:
       includeAll: false
       includedProperties:
-        - post_number
+        #- post_number
         - description
         - lastUpdated
         #- tags
         - aliases
       excludedProperties: []
       hidePropertiesView: false
+      collapsed: true
     order: 5
     layout:
       position: beforeBody

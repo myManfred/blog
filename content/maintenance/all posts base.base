@@ -1,0 +1,17 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.hasTag("blog")
+        - '!file.inFolder("maintenance")'
+    order:
+      - date
+      - file.name
+      - lastUpdated
+      - description
+    sort:
+      - property: date
+        direction: ASC
+    markers: number
+    indentProperties: false
