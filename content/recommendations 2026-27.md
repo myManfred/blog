@@ -23,9 +23,10 @@ ongoing collection of media and stuff that I want to recommend from the amazing 
 
 # entertainment
 1. [The Bear (2022)](https://www.themoviedb.org/tv/136315-the-bear)
-	- Psychologial Drama, "recovering from trauma?", an actual take on trying to help oneself in the chaos that is life.
+	- how to try to heal yourself when "LIFE" + a restaurant
+	- somehow the way actors act is more realistic than real people.
 	- what being "great" looks like.
-	- captured *panic* in such a realistic manner - it made me so tense. Loved the way the series was photographed and directed.
+	- captured *panic* with an accuracy - it made me so tense. Loved the way the series was photographed and directed.
 	- Have never looked at restaurants the same way before. 
 2. [Godzilla Minus One (2023)](https://www.themoviedb.org/movie/940721-1-0) and [Godzilla Minus Zero (2026)](https://www.themoviedb.org/movie/1381071-0-0)
 	- Even if Godzilla wasn't there, these movies would still be great. It's not just monsters fighting each other, there is actually a good story.
