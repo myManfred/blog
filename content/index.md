@@ -34,11 +34,11 @@ A blog can fascilitate that.
 
 # now
 
-- listening - [Light, Dark, Light Again by Angie McMahon](https://open.spotify.com/album/7kGXsZHSwblgzytzITVbLg?si=WeLrPVFJQqueehgij8-hUw)
+- listening - [*Kurukshetra* by Aditya and Prerna](https://open.spotify.com/album/6bJbRzMZOSGJxjwlGRov6h?si=fEVOg1pDSP6Q_xRCzYAtBQ)
 - watching - ~~[The Bear](https://www.themoviedb.org/tv/136315-the-bear)~~ watched it, it's great.
 - reading 
 	- [[Anxiety; A philosophical guide]] by Samir Chopra
-	- The Score by C. Thi Nguyen
+	- [[The Score]] by C. Thi Nguyen
 
 
 ---
